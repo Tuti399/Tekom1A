@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Referensi Layout - Teknologi Informasi</title>
+    <style>
+        {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            padding: 20px;
+        }
+
+        .container {
+            width: 1000px; 
+            margin: 0 auto;
+            background-color: #fff;
+            border: 1px solid #999;
+        }
+
+        header {
+            background-color: #daa520; 
+            color: white;
+            padding: 15px;
+            text-align: center;
+            font-size: 24px;
+            font-weight: bold;
+            border-bottom: 2px solid #fff;
+        }
+		
+        .main-wrapper {
+            display: flex;
+            align-items: stretch; 
+        }
+
+        aside {
+            background-color: #1a1a1a;
+            color: white;
+            width: 250px; 
+            padding: 20px;
+        }
+
+        aside h3 {
+            font-size: 14px;
+            margin-bottom: 10px;
+            text-decoration: underline;
+        }
+
+        aside ul {
+            list-style: none;
+            font-size: 12px;
+            line-height: 1.6;
+        }
+
+        main {
+            flex: 1;
+            padding: 20px;
+            background-color: #ffffff;
+        }
+
+        main h2 {
+            margin-bottom: 15px;
+            font-size: 20px;
+        }
+
+        .banner-placeholder {
+            background-color: #000;
+            color: #fff;
+            padding: 40px 20px;
+            text-align: center;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            border: 2px solid #444;
+        }
+
+        p {
+            font-size: 13px;
+            line-height: 1.6;
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+
+        h3.table-title {
+            font-size: 16px;
+            margin-top: 20px;
+            margin-bottom: 10px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 12px;
+        }
+
+        table thead {
+            background-color: #daa520;
+            color: white;
+        }
+
+        table th, table td {
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align: left;
+        }
+
+        footer {
+            background-color: #b22222;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            font-size: 12px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            Teknologi Informasi
+        </header>
+
+        <div class="main-wrapper">
+            <aside>
+                <h3>Program Studi</h3>
+                <ul>
+                    <li>D3 Teknik Komputer</li>
+                    <li>D3 Manajemen Informatika</li>
+                    <li>D4 Teknologi Rekayasa Perangkat Lunak</li>
+                </ul>
+            </aside>
+
+            <main>
+                <h2>Selamat Datang</h2>
+                
+                <div class="banner-placeholder">
+                    <h1 style="font-size: 18px;">Teknologi Informasi</h1>
+                    <p style="text-align: center; font-size: 11px; margin: 5px 0;">PNP - Padang - 2023</p>
+                    <ul style="list-style: none; font-size: 10px; text-align: left; display: inline-block;">
+                        <li>• D3 Teknik Komputer</li>
+                        <li>• D3 Sistem Informasi</li>
+                        <li>• D4 Teknologi Rekayasa Perangkat Lunak</li>
+                    </ul>
+                </div>
+
+                <p>
+                    Jurusan Teknologi Informasi menghasilkan tenaga profesional di bidang teknologi informasi, 
+                    khususnya dalam pengelolaan sistem berbasis komputer yang mampu beradaptasi di berbagai sektor industri modern.
+                </p>
+                <p>
+                    Fasilitas yang tersedia meliputi ruang kelas ber-AC, laboratorium komputer dengan spesifikasi tinggi, 
+                    serta lingkungan belajar yang nyaman dan kondusif.
+                </p>
+
+                <h3 class="table-title">Akreditasi Program Studi</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th width="30">No</th>
+                            <th>Program Studi</th>
+                            <th>Jenjang</th>
+                            <th>Akreditasi</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>Teknik Komputer</td>
+                            <td>D3</td>
+                            <td>Baik Sekali</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>Manajemen Informatika</td>
+                            <td>D3</td>
+                            <td>Unggul</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>Teknologi Rekayasa Perangkat Lunak</td>
+                            <td>D4</td>
+                            <td>Baik Sekali</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </main>
+        </div>
+
+        <footer>
+            Copyright &copy; 2026 Teknologi Informasi PNP
+        </footer>
+    </div>
+
+</body>
+</html>
