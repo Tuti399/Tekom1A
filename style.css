@@ -1,0 +1,96 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #f0f0f0;
+}
+
+.container {
+    width: 900px;
+    margin: 0 auto;
+    border: 2px solid #ccc;
+    background-color: #fff;
+}
+
+header {
+    background-color: #f39c12; /* Warna Oranye */
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+}
+
+.main-content {
+    display: flex;
+    min-height: 400px;
+}
+
+.sidebar {
+    width: 250px;
+    background-color: #000; /* Warna Hitam */
+    color: #fff;
+    padding: 20px;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar ul li {
+    margin-bottom: 10px;
+    font-size: 0.9em;
+}
+
+.content {
+    flex: 1;
+    padding: 20px;
+}
+
+.hero-section {
+    background-color: #1a1a1a;
+    color: white;
+    padding: 15px;
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.hero-img {
+    width: 150px;
+    height: auto;
+    border: 2px solid #fff;
+}
+
+.hero-text h3 {
+    margin-top: 0;
+    color: #f39c12;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+table, th, td {
+    border: 1px solid #f39c12;
+}
+
+th {
+    background-color: #f39c12;
+    color: white;
+    padding: 8px;
+}
+
+td {
+    padding: 8px;
+    font-size: 0.9em;
+}
+
+footer {
+    background-color: #e74c3c; /* Warna Merah */
+    color: white;
+    text-align: center;
+    padding: 5px 0;
+    font-size: 0.8em;
+}
